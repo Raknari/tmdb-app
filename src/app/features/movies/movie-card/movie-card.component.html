@@ -1,0 +1,10 @@
+<a [routerLink]="['/movies', movie().id]">
+  <div class="card">
+    <img [src]="posterUrl()" [alt]="movie().title" />
+    <div class="info">
+      <h3>{{ movie().title }}</h3>
+      <span>{{ movie().vote_average | number:'1.1-1' }}</span>
+      <p>{{ movie().overview }}</p>
+    </div>
+  </div>
+</a>

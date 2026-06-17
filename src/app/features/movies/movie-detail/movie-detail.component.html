@@ -1,0 +1,20 @@
+@if (movie()) {
+  <a class="back" [routerLink]="['/']">← Voltar</a>
+  <div class="detail">
+    <img
+      [src]="'https://image.tmdb.org/t/p/w400' + movie()!.poster_path"
+      [alt]="movie()!.title"
+    />
+    <div class="info">
+      <h1>{{ movie()!.title }}</h1>
+      <span class="rating">⭐ {{ movie()!.vote_average | number:'1.1-1' }}</span>
+      <span class="year">{{ movie()!.release_date | date:'yyyy' }}</span>
+      <button (click)="toggleFavorite()">
+        {{ isFavorite() ? '❤️ Remover dos favoritos' : '🤍 Favoritar' }}
+      </button>
+      <p>{{ movie()!.overview }}</p>
+    </div>
+  </div>
+} @else {
+  <div class="loading">Carregando...</div>
+}

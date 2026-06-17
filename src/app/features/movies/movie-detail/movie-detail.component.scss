@@ -1,0 +1,64 @@
+.back {
+  display: inline-block;
+  margin: 32px 48px 0;
+  color: #aaa;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.2s;
+
+  &:hover {
+    color: #f0f0f0;
+  }
+}
+
+.detail {
+  display: flex;
+  gap: 40px;
+  padding: 48px;
+  max-width: 900px;
+  margin: 0 auto;
+
+  img {
+    width: 280px;
+    border-radius: 8px;
+    flex-shrink: 0;
+  }
+
+  .info {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    h1 {
+      font-size: 28px;
+      font-weight: 700;
+    }
+
+    .rating {
+      color: #f5c518;
+      font-weight: bold;
+      font-size: 16px;
+    }
+
+    .year {
+      color: #aaa;
+      font-size: 14px;
+    }
+
+    p {
+      color: #ccc;
+      line-height: 1.7;
+      font-size: 15px;
+    }
+  }
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: #aaa;
+  font-size: 18px;
+  letter-spacing: 2px;
+}

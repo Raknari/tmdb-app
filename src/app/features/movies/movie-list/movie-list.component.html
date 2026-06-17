@@ -1,0 +1,20 @@
+<app-movie-search (search)="onSearch($event)" />
+
+<form [formGroup]="filterForm">
+  <select formControlName="genre">
+    <option [ngValue]="null">Todos os gêneros</option>
+    @for (genre of genres(); track genre.id) {
+      <option [ngValue]="genre.id">{{ genre.name }}</option>
+    }
+  </select>
+</form>
+
+@if (loading()) {
+  <div class="loading">Carregando...</div>
+} @else {
+  <div class="movie-list">
+    @for (movie of movies(); track movie.id) {
+      <app-movie-card [movie]="movie" />
+    }
+  </div>
+}

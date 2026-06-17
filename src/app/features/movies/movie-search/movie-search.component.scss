@@ -1,0 +1,27 @@
+.search-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 32px 32px 0;
+
+  input {
+    width: 100%;
+    max-width: 480px;
+    padding: 12px 20px;
+    background: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: 8px;
+    color: #f0f0f0;
+    font-size: 15px;
+    font-family: 'Segoe UI', sans-serif;
+    outline: none;
+    transition: border-color 0.2s;
+
+    &::placeholder {
+      color: #666;
+    }
+
+    &:focus {
+      border-color: #f5c518;
+    }
+  }
+}
